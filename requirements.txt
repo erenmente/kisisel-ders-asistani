@@ -1,0 +1,24 @@
+# ==============================================
+# 🎓 Akıllı Kişisel Asistan - Bağımlılıklar
+# ==============================================
+
+# --- Arayüz ---
+streamlit>=1.45.0           # Web arayüzü framework'ü
+
+# --- PDF İşleme ---
+pdfplumber>=0.11.0          # PDF'den metin çıkarma
+
+# --- Yapay Zeka ---
+google-generativeai>=0.8.0  # Google Gemini API SDK
+
+# --- Vektör Veritabanı (RAG için) ---
+faiss-cpu>=1.10.0           # Facebook AI Similarity Search (vektör arama)
+
+# --- Metin İşleme ---
+langchain-text-splitters>=0.3.0  # Akıllı metin parçalama
+
+# --- Ortam Değişkenleri ---
+python-dotenv>=1.0.0        # .env dosyasından API key okuma
+
+# --- Yardımcı ---
+numpy>=2.0.0                # Sayısal işlemler (FAISS için)

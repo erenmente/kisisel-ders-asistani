@@ -1,0 +1,24 @@
+# ==============================================
+# .gitignore - Git'e yüklenmemesi gereken dosyalar
+# ==============================================
+
+# Sanal ortam (alet çantası - başkasının bilgisayarında farklı olur)
+venv/
+
+# Ortam değişkenleri (API anahtarların burada - KİMSEYE GÖSTERİLMEMELİ!)
+.env
+
+# Python cache dosyaları (otomatik oluşur, gerek yok)
+__pycache__/
+*.pyc
+*.pyo
+
+# ChromaDB veritabanı dosyaları (her kullanıcıda farklı olacak)
+data/chroma_db/
+
+# IDE ayarları
+.vscode/
+.idea/
+
+# Yüklenen PDF'ler (gizlilik - ders notları kişisel)
+uploads/
